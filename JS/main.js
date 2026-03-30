@@ -128,12 +128,12 @@ function deletAlert(i) {
     confirmButtonText: "نعم قم بالحذف!",
   }).then((result) => {
     if (result.isConfirmed) {
+      deletClinte(i);
       Swal.fire({
         title: "! تم الحذف بنجاح ",
         // text: ".",
         icon: "success",
       });
-      deletClinte(i);
     }
   });
 }
