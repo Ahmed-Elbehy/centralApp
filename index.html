@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="sweetAlert2/css/sweetalert2.min.css">
+    <title>Ready file</title>
+</head>
+
+<body>
+    <div class="container mt-5 d-flex flex-column align-items-center">
+        <div class="alert alert-danger mt-2 d-none" id="foundNumber">
+            الرقم موجود بالفعل
+        </div>
+        <div class="alert alert-danger mt-2 d-none" id="foundName">
+            الاسم موجود بالفعل
+        </div>
+        <!-- start input data  -->
+        <div class="iputs d-flex justify-content-center">
+            <input id="name" type="text" placeholder="الاسم" class="form-control m-3">
+            <input id="phone-number" type="tel" placeholder="رقم الهاتف" class="form-control m-3" maxlength="11">
+        </div>
+        <div class="alert alert-danger mt-2 d-none " id="valedat-Alert">
+            من فضلك أدخل رقم صحيح مكون من 11 رقم
+        </div>
+        <div class="buttons mt-2 d-flex">
+            <button id="submit" class="btn  ms-3" disabled>حفظ</button>
+
+            <input id="search" type="search" class="form-control " placeholder="بحث">
+
+        </div>
+        <!-- end input data  -->
+
+        <!-- start outpot -->
+        <div class="outpot mt-3">
+            <table>
+                <thead>
+                    <tr>
+                        <th>
+                            ID
+                        </th>
+                        <th>
+                            اسم العميل
+                        </th>
+                        <th>
+                            رقم العميل
+                        </th>
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                    <!-- <tr>
+                        <td>0</td>
+                        <td>احمد</td>
+                        <td>0120554410521</td>
+                        <td>
+                            <button type="button" class="btn delet-btn btn-danger " onclick="deletAlert(${i})">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </button>
+                                                        <button type="button" class="btn update-btn btn-primary" onclick="updatePrudct(${i})">
+                                <i class="fa-solid fa-pen"></i>
+                            </button>
+                        </td>
+                    </tr> -->
+                </tbody>
+            </table>
+        </div>
+        <!-- end aoutpot -->
+    </div>
+
+    <script src="JS/main.js"></script>
+    <script src="JS/all.min.js"></script>
+    <script src="JS//bootstrap.bundle.min.js"></script>
+    <script src="sweetAlert2/js/sweetalert2.min.js"></script>
+</body>
+
+</html>
